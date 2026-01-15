@@ -1,12 +1,3 @@
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Run the app:
-   `npm run dev`
 🏠 Real Estate Booking System
 
 A responsive real estate booking platform, designed to simplify property exploration and booking for users. The platform provides dynamic filtering, an interactive UI, and seamless navigation across devices.
@@ -38,3 +29,15 @@ Enjoy a fully responsive layout optimized for mobile, tablet, and desktop device
 Built the filtering and search functionality for dynamic property display.
 
 Ensured cross-browser compatibility and optimized UI performance.
+
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Run the app:
+   `npm run dev`
+
+   
