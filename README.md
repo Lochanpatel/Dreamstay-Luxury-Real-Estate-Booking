@@ -41,3 +41,17 @@ Ensured cross-browser compatibility and optimized UI performance.
    `npm run dev`
 
    
+
+## Network Testing
+
+To validate behavior under different connection types:
+
+1. Start the local server:
+   ```bash
+   npm run dev -- --host 0.0.0.0 --port 4173
+   ```
+2. Open Chrome DevTools → **Network** → choose throttling profiles (No throttling, Fast 4G, Slow 3G, Offline).
+3. Reload the page and verify the hero heading and listings render on online profiles.
+4. In offline mode, navigation is expected to fail unless offline caching is implemented.
+
+Reference results from this repository are documented in `NETWORK_TEST_REPORT.md`.
